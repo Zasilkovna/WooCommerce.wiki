@@ -1,3 +1,5 @@
+Pomocí našeho oficiálního pluginu můžete v košíku eshopu vybírat výdejní místa Zásilkovny i externích dopravců v celé Evropě, nebo vybrat doručení na adresu do 25 zemí Evropské unie. Objednávky do Zásilkovny můžete odesílat hromadně na jedno kliknutí.
+
 ## Funkce pluginu:
 * výběr výdejního místa v košíku eshopu pomocí widgetu v6
 * doručení na výdejní místa Zásilkovny (Česká republika, Slovensko, Maďarsko a Rumunsko)
