@@ -1,4 +1,4 @@
-##Funkce pluginu:
+## Funkce pluginu:
 * výběr výdejního místa v košíku eshopu pomocí widgetu v6
 * doručení na výdejní místa Zásilkovny (Česká republika, Slovensko, Maďarsko a Rumunsko)
 * doručení na výdejní místa dopravců v celé Evropě
