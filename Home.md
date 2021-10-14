@@ -7,4 +7,12 @@
 * u každé objednávky se po odeslání do Zásilkovny automaticky zobrazí číslo zásilky s proklikem na stránku webovou stránku s trasováním zásilky
 * tisk štítků včetně štítků dopravců
 
-
+## Roadmap
+Co chystáme:
+* výběr výdejního místa při ručním vytvoření objednávky v administraci
+* změna výdejního místa u již existující objednávky
+* tisk seznamu zásilek
+* automatické zjištění aktuálního stavu zásilky
+* možnost automatické změny stavu objednávky podle stavu zásilky
+* vytváření reklamačního asistenta
+* vyplnění celních deklarací a odesílání zásilek i do zemí mimo EU
