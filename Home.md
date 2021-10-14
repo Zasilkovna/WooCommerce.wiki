@@ -8,7 +8,7 @@ Pomocí našeho oficiálního pluginu můžete v košíku eshopu vybírat výdej
 * automatické odesílání objednávek do Zásilkovny na jedno kliknutí
 * u každé objednávky se po odeslání do Zásilkovny automaticky zobrazí číslo zásilky s proklikem na stránku webovou stránku s trasováním zásilky
 * tisk štítků včetně štítků dopravců
-* ověření věku 18+ můžete nastavit pro každý produkt. Při výdeji zásilky na výdejním místě bude ověřen věk zákazníka
+* ověření věku 18+ můžete nastavit pro každý produkt. Při výdeji zásilky na výdejním místě bude ověřen věk zákazníka.
 
 ## Roadmap
 Co chystáme:
