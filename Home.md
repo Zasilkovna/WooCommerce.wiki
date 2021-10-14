@@ -16,3 +16,6 @@ Co chystáme:
 * možnost automatické změny stavu objednávky podle stavu zásilky
 * vytváření reklamačního asistenta
 * vyplnění celních deklarací a odesílání zásilek i do zemí mimo EU
+
+## Changelog
+1.0.0 - první verze pluginu Zásilkovna
