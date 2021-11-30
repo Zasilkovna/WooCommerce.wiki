@@ -22,3 +22,4 @@ Co chystáme:
 
 ## Changelog
 1.0.0 - první verze pluginu Zásilkovna
+1.0.1 - oprava nahlášených chyb
