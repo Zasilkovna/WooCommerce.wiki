@@ -334,4 +334,18 @@ Pokud ještě nemáte schválený účet, ale snažíte se odeslat zásilku do Z
 
 ![32 nespravne API heslo](https://user-images.githubusercontent.com/57401091/161035486-490c6203-dedb-4e97-89be-9ca2f8f0f70d.png)
 
+# Časté dotazy
+
+## Jaká je minimální požadovaná verze WordPress a verze PHP ?
+
+Abychom mohli využívat moderní postupy při vývoji a funkce pluginu i nadále rozšiřovat, je potřeba plugin provozovat na WordPress 5.3+ a PHP 7.2 - 7.4. Plugin v současné době nepodporuje PHP 8.
+
+## Je plugin zdarma ?
+
+Ano. Všechny funkce pluginu jsou poskytovány zdarma. Není potřeba zakoupit žádná prémiová rozšíření.
+
+## Chybí mi nějaká funkce, co mám dělat 
+
+Na přidávání nových funkcí průběžně pracujeme.Pokud by jste uvítali nějakou další funkci, napište nám.
+
 Budete-li potřebovat jakkoliv pomoci s řešením problémů při používání našeho pluginu, prosím kontaktujte naši technickou podporu na [technicka.podpora@zasilkovna.cz](mailto:technicka.podpora@zasilkovna.cz). 
