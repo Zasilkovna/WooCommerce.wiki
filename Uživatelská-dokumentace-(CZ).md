@@ -162,3 +162,36 @@ Pokud nastavujete dopravu na adresu, máte možnost nastavit ověření doručov
 
 ![11 misto vyzvednuti](https://user-images.githubusercontent.com/57401091/161021012-98239fda-035a-4757-8283-6bc9b2495228.png)
 
+Po kliknutí na tlačítko **ověřit doručovací adresu**, dojde k otevření widget HD, kde můžete doručovací adresu upřesnit. Adresu můžete vybrat také umístěním špendlíku na mapě. Po kliknutí na tlačítko **Potvrdit vybranou adresu**. Plugin ji uloží a použije jako adresu doručení u zásilky. Výhodou je, že u takto ověřené adresy, bude rozdělena ulice a číslo popisné, což někteří dopravci již vyžadují. 
+
+![12 overeni adresy widget](https://user-images.githubusercontent.com/57401091/161021859-410f63a2-3083-4bf4-980b-e60dbd422e3f.png)
+
+**Povinné ověření adresy:**  
+
+Pokud zvolíte povinné ověření adresy, zákazníkovi se v pokladně zobrazí tlačítko **Vyberte místo vyzvednutí** a pod nim nápis **Adresa doručení nebyla ověřena. Ověření adresy doručení u tohoto dopravce je povinné.** V případě, že zákazník klikne na objednat, aniž by ověřil doručovací adresu, zobrazí se mu v pokladně stejná hláška a nebude možné pokračovat v objednání. Zákazník tedy bude nucen ověřit adresu a až pak definitivně objednat.  
+
+**Dobrovolné ověření adresy** 
+
+Zvolíte-li možnost dobrovolné ověření adresy, zákazník nebude nucen doručovací adresu ověřit. Může tedy po zadání doručovací adresy kliknout na tlačítko **Ověřit doručovací adresu** nebo na tlačítko **objednat**, které ho pustí dále. 
+
+**Nepoužívat ověření adresy **
+
+Tlačítko ověřit doručovací adresu se zákazníkovi v tomto případě v pokladně vůbec nezobrazí. 
+
+**Výdejní místa - použití widgetu v6** 
+
+V případě použití dopravy na výdejní místo, se zákazníkovi v pokladně zobrazí tlačítko **Vyberte místo vyzvednutí**. Kliknutím na toto tlačítko si klient zobrazí widget v6, ve kterém si může vybrat požadované výdejní místo. Zobrazení výdejních míst závisí na nastavení povolených zemí, které lze editovat ve Vaší klientské zóně v části **Informace o uživateli** v podsekci **Nastavení povolených poboček**. 
+
+![12 1 vybrane vydejni mist](https://user-images.githubusercontent.com/57401091/161022890-df42f51c-98cb-43de-9a97-d143ac6cc342.png)
+
+![12 2 vybrat vydejni misto](https://user-images.githubusercontent.com/57401091/161022926-1221a592-eaa9-4fc6-8733-4e4af223d474.png)
+
+POZNÁMKA: Tento widget zobrazuje výdejní místa zásilkovny i výdejní místa externích dopravců, pokud je máte povolené ve Vaší klientské zóně. Povolení externích výdějných míst se projeví během několika hodin po aktivaci.
+
+![12 3  ext vydajne miesta](https://user-images.githubusercontent.com/57401091/161023606-b37422e4-519a-49e9-ba79-86ad24b0769a.png)
+
+**Klikněte na tlačítko uložit změny.**
+
+![13 dopravce-nastaveni](https://user-images.githubusercontent.com/57401091/161024150-fe3e112d-2341-4ad8-99b8-2ee0784154f8.png)
+
+Toto nastavení je třeba provést pro každou zemi, do které chcete expedovat pomocí Zásilkovny. Po ukončení nastavení máte plugin Zásilkovny připraven k použití. Můžete expedovat.
