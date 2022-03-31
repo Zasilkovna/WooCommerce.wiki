@@ -229,7 +229,22 @@ V této sekci Vám po nainstalování pluginu Zásilkovny přibyly čtyři nové
 Tato akce odešle data zvolených objednávek do Zásilkovny. Zároveň vrací pod nadpisem **Objednávky** odpověď, zda se podání zásilky zdařilo nebo ne, spolu s barevným pruhem značícím úspěch (zelený) nebo chybu (červený). Více informací o řešení chyb naleznete v sekci **Nejčastější problémy**).  
 
 ![16 nope](https://user-images.githubusercontent.com/57401091/161026022-37edf0b9-4fad-4fb1-9874-cab1fc87ae69.png)
+
 ![17 yep](https://user-images.githubusercontent.com/57401091/161026036-683583ba-2725-4b11-be3d-3dc8a626b93a.png)
 
+### Tisk štítků 
 
+Po podání zásilky do našeho systému je třeba pro ni vygenerovat štítek, který následně nalepíte na zásilku. Toto tlačítko vygeneruje štítky pouze pro zásilky Zásilkovny. 
+
+### Tisk štítků dopravců
+
+Toto tlačítko Vám vygeneruje přímé štítky dopravce.  
+
+## Individuální zpracování objednávek: 
+
+U jednotlivých zásilek lze provést veškeré potřebné akce pro běžné fungování za pomoci kliknutí na ikony, které se zobrazují ve sloupci **Zásilkovna**. 
+
+![18 ikony](https://user-images.githubusercontent.com/57401091/161026842-57517719-45ad-4188-b968-0ea653778998.png)
+
+### Vysvětlíme si tedy funkce jednotlivých ikon
 
