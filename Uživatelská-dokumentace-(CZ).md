@@ -26,7 +26,7 @@ Pokud zatím nemáte nainstalovanou starší verzi pluginu, přejděte do správ
 
 Klikněte tedy na **Pluginy** a v následující nabídce vyberte **Instalace pluginů**. Na kartě **instalace pluginů** zadejte do vyhledávacího pole vpravo Packeta. Najděte plugin **Packeta** a klikněte na **Instalovat** a pak na **Aktivovat**. 
 
-![0 1 instalace](https://user-images.githubusercontent.com/57401091/160993569-6e5cb86c-29cb-4564-ad1b-e0c15f75d468.png)
+![screen3](https://user-images.githubusercontent.com/57401091/161015593-56234b89-c481-430b-85ff-9eb8c63c6bbb.png)
 
 ![0 2 aktivovat](https://user-images.githubusercontent.com/57401091/160993815-2c2963c0-8867-4b2a-8428-fbe91eba7179.png)
 
