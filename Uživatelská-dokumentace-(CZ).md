@@ -275,3 +275,63 @@ Po úspěšném podání zásilky se ve sloupci **Trasovací číslo** zobrazí 
 ![26 sheet](https://user-images.githubusercontent.com/57401091/161029907-0dc0f182-69fd-47f0-a4cc-8e90407b4567.png)
 
 Výběr akcí se po úspěšném podání zásilky do systému Zásilkovny zmenší pouze na jednu ikonu s listem papíru. Přes tuto ikonu lze tisknout jednotlivé štítky pro zásilky. Tento tisk vždy, pokud se jedná o štítek na dopravce, nejdříve zkusí vygenerovat štítek přímý. Pokud se nepodaří vygenerovat přímý štítek dopravce, vygeneruje štítek Zásilkovny, který lze použít také. 
+
+## Úprava dat zásilky
+
+Občas je třeba  některé údaje o zásilce upravit. K úpravě dat se dostanete kliknutím na modrý nápis s číslem objednávky a jménem zákazníka v přehledu objednávek.  
+
+![27 uprava dat](https://user-images.githubusercontent.com/57401091/161033650-75aa7014-9928-48d1-915a-0a1ca91a8cf2.png)
+
+Po kliknutí na objednávku se zobrazí data, (adresa doručení, případně vybrané výdejní místo, hmotnost zásilky, dodací údaje, výčet zboží v objednávce...), která lze editovat tak, jak jste zvyklí.  S instalací pluginu Zásilkovna Vám vpravo přibylo okno, ve kterém můžete upravovat další parametry.
+
+Na této stránce lze provést změnu cílového výdejního místa:
+
+Kliknutí na tlačítko **Vyberte místo vyzvednutí** Vám otevře náš widget v6, ve kterém budete moci zvolit jiné výdejní místo.
+
+![28 uprava zasielky vydajne miesto](https://user-images.githubusercontent.com/57401091/161033870-72bf425d-3270-42d7-963a-fd31c42d6a30.png)
+
+Dále lze na této stránce provést i změnu hmotnosti zásilky a jejích rozměrů.
+
+![29 uprava zasielky hmotnost](https://user-images.githubusercontent.com/57401091/161033971-bb7fbd80-52ca-45ea-9148-31062857f7a6.png)
+
+Veškeré úpravy dat je třeba potvrdit tlačítkem **Aktualizovat**.
+
+![30 uprava zasielky ulozit](https://user-images.githubusercontent.com/57401091/161034260-2fc2edb6-ee26-445f-9f95-2e4a380dfee3.png)
+
+# Nejčastější problémy
+
+## Selhání podání   
+
+Nejčastějším problémem, který se objevuje je, když selže podání zásilky do systému Zásilkovny. Při pokusu o podání zásilky se vrátí chybová hláška s červeným pruhem.
+
+![23 nope](https://user-images.githubusercontent.com/57401091/161029574-014fab8e-6bfd-4974-8b3d-c6281ebc26fc.png)
+
+V tomto případě zásilka pravděpodobně obsahuje data, která z rozličných důvodů nejsou buď naším systémem, nebo přímo dopravcem považována za validní. Bližší informace o tom, co konkrétně se stalo, naleznete v sekci **Zásilkovna - Log**. 
+
+V této sekci se zobrazují odpovědi našeho systému na akce provedené v administraci WooCommerce, které souvisí se Zásilkovnou.   
+
+**POZNÁMKA: **Zobrazuje se posledních 100 záznamů. 
+
+Chyby jsou zvýrazněny tučně a nejčastěji obsahují zprávu "errorMessage":"Failed to validate attributes". Tato zpráva značí, že některá data v objednávce nejsou považována za validní. Za touto zprávou následuje výčet dat, která jsou nevalidní.  
+
+![31 log](https://user-images.githubusercontent.com/57401091/161034762-364c9d4d-493f-4d42-aede-20d11f036065.png)
+
+Nejčastějšími problémy bývá špatně uvedené PSČ, nekorektní formát telefonního čísla adresáta či chybějící hmotnost u zásilky. Všechny tyto chyby lze napravit v detailu zásilky, viz kapitola **Úprava dat zásilky**.  
+
+## Zásilkovna se nenabízí jako možnost dopravy v pokladně:  
+
+Tento problém může vzniknout z několika důvodů:   
+
+1. Zásilkovna není přiřazena jako způsob dopravy v daném regionu. V tomto případě prosím nastavte Zásilkovnu jako metodu přepravy v Zónách dopravy, viz **Nastavení sekce WooCommerce - Doprava**. 
+
+2. Ve vybrané zemi doručení není nastavený žádný dopravce. Náš plugin nabízí způsoby dopravy dle vybrané země doručení v pokladně. V případě že se žádná metoda nezobrazuje, prosím překontrolujte zda máte dopravce v dané zemi správně nastavené a aktivované dle kapitoly **Nastavení dopravců**. 
+
+3. Celková hmotnost zboží v košíku a obalových materiálů překračuje váhová pravidla pro dopravce v dané zemi. Náš plugin počítá cenu dopravy na základě váhových pravidel nastavených u daného dopravce (do těchto výpočtů se zahrnuje i hmotnost obalového materiálu nastavená v **Zásilkovna - nastavení**).V případě překročení těchto váhových pravidel, přestane dopravce nabízet.  
+
+## Účet není schválen 
+
+Pokud ještě nemáte schválený účet, ale snažíte se odeslat zásilku do Zásilkovny, dostanete chybu a v logu uvidíte hlášku, že zadáváte špatné heslo API. Schválení účtu obvykle trvá 2-3 pracovní dny. Po schválení Vašeho účtu budete informováni e-mailem. 
+
+![32 nespravne API heslo](https://user-images.githubusercontent.com/57401091/161035486-490c6203-dedb-4e97-89be-9ca2f8f0f70d.png)
+
+Budete-li potřebovat jakkoliv pomoci s řešením problémů při používání našeho pluginu, prosím kontaktujte naši technickou podporu na [technicka.podpora@zasilkovna.cz](mailto:technicka.podpora@zasilkovna.cz). 
