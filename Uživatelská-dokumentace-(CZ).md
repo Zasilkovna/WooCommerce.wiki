@@ -118,7 +118,9 @@ Tento parametr slouží k uvedení průměrné hmotnosti obalového materiálu f
 
 ## Provést aktualizaci dopravců 
 
-Než přejdeme k nastavení jednotlivých dopravců, je třeba je aktualizovat. V sekci Zásilkovna - Nastavení dopravců klikněte na tlačítko Provést aktualizaci dopravců. Po aktualizaci se seznam níže zaplní všemi dostupnými zeměmi, kam lze se Zásilkovnou doručovat.  
+Než přejdeme k nastavení jednotlivých dopravců, je třeba je aktualizovat. V sekci **Zásilkovna - Nastavení dopravců** klikněte na tlačítko **Provést aktualizaci dopravců**. Po aktualizaci se seznam níže zaplní všemi dostupnými zeměmi, kam lze se Zásilkovnou doručovat.  
 
 **POZNÁMKA**: V seznamu zemí jsou uvedeny i země, které vyžadují celní deklarace, s dopravci těchto zemí náš plugin v tuto chvíli nedokáže pracovat a dopravci těchto zemí nejdou nastavit ani povolit. Zobrazuje se u nich hláška s modrým pruhem "Tohoto dopravce nelze použít, protože vyžaduje zadání celní deklarace"  
+
+![9 Aktualizace](https://user-images.githubusercontent.com/57401091/161017381-7f39e97b-d82a-463e-9b3e-e2e460991488.png)
 
