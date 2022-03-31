@@ -349,3 +349,12 @@ Ano. Všechny funkce pluginu jsou poskytovány zdarma. Není potřeba zakoupit �
 Na přidávání nových funkcí průběžně pracujeme.Pokud by jste uvítali nějakou další funkci, napište nám.
 
 Budete-li potřebovat jakkoliv pomoci s řešením problémů při používání našeho pluginu, prosím kontaktujte naši technickou podporu na [technicka.podpora@zasilkovna.cz](mailto:technicka.podpora@zasilkovna.cz). 
+
+# Roadmap
+Co chystáme:
+* výběr výdejního místa při ručním vytvoření objednávky v administraci
+* možnost změny přepravce Zásilkovny u již existující objednávky (např. objednávku na výdejního místo chcete změnit na doručení na adresu)
+* automatické zjištění aktuálního stavu zásilky
+* možnost automatické změny stavu objednávky podle stavu zásilky
+* vytváření reklamačního asistenta
+* vyplnění celních deklarací a odesílání zásilek i do zemí mimo EU
