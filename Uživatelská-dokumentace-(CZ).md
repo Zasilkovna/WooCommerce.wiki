@@ -64,4 +64,22 @@ Takto postupujte pro všechny zóny dopravy, pro které chcete povolit metodu do
 
 ## Nastavení sekce Produkty
 
-Náš plugin Vám přidává možnost zaškrtnout u produktu v záložce **Zásilkovna** funkci **Ověření věku 18+**. V případě zásilky, která by obsahovala produkt s tímto parametrem zaškrtnutým, bude při předání zásilky příjemci vyžadováno ověření věku. Tuto funkci naleznete v sekci  Produkty, v podsekci Přehled produktů. Při vybraném produktu klikněte na tlačítko upravit. V následující kartě naleznete Data o produktu, kde je kategorie Zásilkovna. V té naleznete zmíněnou funkci Ověření věku 18+. 
+Náš plugin Vám přidává možnost zaškrtnout u produktu v záložce **Zásilkovna** funkci **Ověření věku 18+**. V případě zásilky, která by obsahovala produkt s tímto parametrem zaškrtnutým, bude při předání zásilky příjemci vyžadováno ověření věku. Tuto funkci naleznete v sekci  **Produkty**, v podsekci **Přehled produktů**. Při vybraném produktu klikněte na tlačítko **upravit**. V následující kartě naleznete **Data o produktu**, kde je kategorie **Zásilkovna**. V té naleznete zmíněnou funkci **Ověření věku 18+**. 
+
+![4 overeni veku](https://user-images.githubusercontent.com/57401091/161009075-fc763c7b-44df-4738-85f7-7c891a891b43.png)
+
+Plugin dokáže také spočítat celkovou hmotnost zásilky, pokud mají produkty v záložce Doprava vyplněnou hmotnost.  
+
+**Pokud nemáte nastavenou hmotnost pro každý produkt, doporučujeme tuto položku nastavit.** 
+
+V případě, že produkty v košíku nebudou mít nastavenou hmotnost, bude potřeba zadat hmotnost zásilky ručně v administraci zásilky. Více informací k administraci zásilky naleznete v sekci **Práce s pluginem**.
+
+![5 doprava - hmotnost](https://user-images.githubusercontent.com/57401091/161010311-f0c16741-623c-457e-b8ad-23dd83682559.png)
+
+## Obecné nastavení pluginu Packeta
+
+Nyní je třeba nakonfigurovat základní nastavení pluginu v sekci **Zásilkovna**, kategorie **nastavení**. 
+
+![6 zasilkovna nastaveni](https://user-images.githubusercontent.com/57401091/161011184-fa1cf9d6-6219-41fc-bfbd-f911d6fca8e5.png)
+
+
