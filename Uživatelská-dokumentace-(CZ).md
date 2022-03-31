@@ -130,7 +130,7 @@ Nyní je třeba pro každou zemi nastavit dopravu, kterou chcete použít. Sekce
 
 ![10 Dopravci](https://user-images.githubusercontent.com/57401091/161018142-b689e579-1e2b-4aa5-a2e7-4719614b9049.png)
 
-POZOR! Dopravce nastavujte postupně. Nejprve je třeba zaškrtnout pole Aktivní dopravce pokud dopravce chcete používat. Po nastavení dopravce nezapomeňte kliknout na Uložit změny. Jinak hrozí smazání vyplněných údajů. Nezapomeňte takto nastavovat dopravce po jednom a postupně nastavení každého dopravce ukládat.  
+**POZOR!** Dopravce nastavujte postupně. Nejprve je třeba zaškrtnout pole **Aktivní dopravce** pokud dopravce chcete používat. Po nastavení dopravce nezapomeňte kliknout na **Uložit změny**. Jinak hrozí smazání vyplněných údajů. Nezapomeňte takto nastavovat dopravce po jednom a postupně nastavení každého dopravce ukládat.  
 
 ### Aktivní dopravce  
 
@@ -142,7 +142,7 @@ Zde vyplňte název, pod jakým se bude daný dopravce zobrazovat ve Vašem esho
 
 ### Váhová pravidla  
 
-Váhová pravidla určují cenu dopravy pro zásilky s hmotností do uvedené hodnoty. Každý aktivní dopravce musí mít alespoň jedno validní váhové pravidlo, aby šel uložit. Lze je přidávat tlačítkem "Přidat další váhové pravidlo". Pravidel přirážky k dobírce může být nastaveno libovolně mnoho. Je však nutné mít nastavenou alespoň jednu sadu pravidel. Povinné! 
+Váhová pravidla určují cenu dopravy pro zásilky s hmotností do uvedené hodnoty. Každý aktivní dopravce musí mít alespoň jedno validní váhové pravidlo, aby šel uložit. Lze je přidávat tlačítkem **Přidat další váhové pravidlo**. Pravidel přirážky k dobírce může být nastaveno libovolně mnoho. Je však nutné mít nastavenou alespoň jednu sadu pravidel. Povinné! 
 
 ### Výchozí přirážka k dobírce  
 
@@ -158,5 +158,7 @@ Toto pole slouží k nastavení limitu, po jehož překročení bude daná dopra
 
 ### Ověření adresy 
 
-Pokud nastavujete dopravu na adresu, máte možnost nastavit ověření doručovací adresy. Tato adresa bude ověřena v košíku. Je možné nastavit povinné ověření, volitelné ověření nebo ověření nepoužívat vůbec. Rozhodnete-li se pro používání ověření adresy, v pokladně se při výběru dopravce, zobrazí tlačítko Ověřit doručovací adresu. 
+Pokud nastavujete dopravu na adresu, máte možnost nastavit ověření doručovací adresy. Tato adresa bude ověřena v košíku. Je možné nastavit povinné ověření, volitelné ověření nebo ověření nepoužívat vůbec. Rozhodnete-li se pro používání ověření adresy, v pokladně se při výběru dopravce, zobrazí tlačítko **Ověřit doručovací adresu**. 
+
+![11 misto vyzvednuti](https://user-images.githubusercontent.com/57401091/161021012-98239fda-035a-4757-8283-6bc9b2495228.png)
 
