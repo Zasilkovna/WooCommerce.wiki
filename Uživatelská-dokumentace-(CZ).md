@@ -195,3 +195,18 @@ POZNÁMKA: Tento widget zobrazuje výdejní místa zásilkovny i výdejní míst
 ![13 dopravce-nastaveni](https://user-images.githubusercontent.com/57401091/161024150-fe3e112d-2341-4ad8-99b8-2ee0784154f8.png)
 
 Toto nastavení je třeba provést pro každou zemi, do které chcete expedovat pomocí Zásilkovny. Po ukončení nastavení máte plugin Zásilkovny připraven k použití. Můžete expedovat.
+
+# Práce s pluginem
+
+Abyste se s pluginem co nejlépe sžili, provedeme Vás vším, co byste měli znát. 
+
+Práce s pluginem jako takovým zahrnuje hlavně zpracovávání objednávek a případné úpravy dat na základě zpětné vazby z našeho systému. 
+
+Záložka **WooCommerce - objednávky** obsahuje seznam veškerých objednávek podaných ve Vašem eshopu. V případě objednávek s dopravou přes Zásilkovnu se u objednávek propíše do sloupce **Výdejní místo či přepravce** název výdejního místa, kam zásilka směřuje či název přepravce zvoleného k přepravě.  
+
+Zároveň ve sloupci **Zásilkovna** uvidíte ikony, skrze které lze s objednávkami jednoduše interagovat. 
+
+![14 objednavka](https://user-images.githubusercontent.com/57401091/161025250-146f456b-f37a-4c32-911a-e6bbe3224693.png)
+
+V této záložce je možné měnit data objednávek, odeslat je do systému Zásilkovny a následně vygenerovat štítek, který bude třeba nalepit na zásilku.
+
