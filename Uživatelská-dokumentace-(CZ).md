@@ -210,3 +210,26 @@ Zároveň ve sloupci **Zásilkovna** uvidíte ikony, skrze které lze s objedná
 
 V této záložce je možné měnit data objednávek, odeslat je do systému Zásilkovny a následně vygenerovat štítek, který bude třeba nalepit na zásilku.
 
+## Podání zásilky: 
+
+Podání zásilky odešle data do systému Zásilkovny a zásilka se objeví ve Vaší klientské sekci v seznamu podaných zásilek. 
+
+Zásilky lze podat hromadnou akcí, nebo pro každou zásilku individuálně.  
+
+## Hromadné akce:  
+
+Hromadná akce provede jednu z akcí, pro všechny zásilky které zaškrtnete. Akci vyberete v menu vlevo nahoře nad objednávkami. Pro provedení vybrané akce je nutno kliknout na tlačítko Použít. 
+
+![15 hromad akce](https://user-images.githubusercontent.com/57401091/161025537-e1f73a4a-d69d-4c96-9898-112a9ad1c969.png)
+
+V této sekci Vám po nainstalování pluginu Zásilkovny přibyly čtyři nové položky. V krátkosti si každou z nich vysvětlíme. 
+
+### Podat zásilky do Zásilkovny 
+
+Tato akce odešle data zvolených objednávek do Zásilkovny. Zároveň vrací pod nadpisem **Objednávky** odpověď, zda se podání zásilky zdařilo nebo ne, spolu s barevným pruhem značícím úspěch (zelený) nebo chybu (červený). Více informací o řešení chyb naleznete v sekci **Nejčastější problémy**).  
+
+![16 nope](https://user-images.githubusercontent.com/57401091/161026022-37edf0b9-4fad-4fb1-9874-cab1fc87ae69.png)
+![17 yep](https://user-images.githubusercontent.com/57401091/161026036-683583ba-2725-4b11-be3d-3dc8a626b93a.png)
+
+
+
