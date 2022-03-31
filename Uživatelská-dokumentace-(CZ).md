@@ -94,4 +94,31 @@ Tento parametr vyžaduje konkrétního **Odesílatele** vytvořeného ve Vaší 
 
 ![8 Oznaüen°](https://user-images.githubusercontent.com/57401091/161013512-53e4c94f-dcb9-4771-9cbb-71a2614653c2.png)
 
+### Formát štítku Zásilkovny 
+
+Nyní je třeba zvolit formát štítku pro zásilky na výdejní místa pro případ nemožnosti generování přímých štítků dopravce.  
+
+POZNÁMKA: Formáty štítku označené 1ks/stránka slouží ke generování jednotlivých štítků pro tisk skrze štítkovačky. 
+
+### Formát štítku dopravce 
+
+Zde je třeba zvolit formát štítku pro případ, kdy bude k dispozici generování přímých štítků dopravců. 
+
+### Platební metoda, která reprezentuje dobírku 
+
+Zvolte Vaši platební metodu, která je považována za dobírku. Objednávka s touto platební metodou bude mít uvedenou dobírku ve výši celkové ceny objednávky.  
+
+Možnost "--" slouží k vypnutí možnosti zasílání na dobírku skrze Zásilkovnu. Při výběru této možnosti se žádná objednávka do Zásilkovny nepropíše s dobírkou.  
+
+### Hmotnost balení 
+
+Tento parametr slouží k uvedení průměrné hmotnosti obalového materiálu fyzické zásilky. Tato hmotnost se přičítá k hmotnosti zboží při automatickém výpočtu hmotnosti zásilky. Ale pouze v případě, že alespoň jeden produkt v zásilce má nastavenou hmotnost. 
+
+**Klikněte na tlačítko uložit změny. ** 
+
+## Provést aktualizaci dopravců 
+
+Než přejdeme k nastavení jednotlivých dopravců, je třeba je aktualizovat. V sekci Zásilkovna - Nastavení dopravců klikněte na tlačítko Provést aktualizaci dopravců. Po aktualizaci se seznam níže zaplní všemi dostupnými zeměmi, kam lze se Zásilkovnou doručovat.  
+
+**POZNÁMKA**: V seznamu zemí jsou uvedeny i země, které vyžadují celní deklarace, s dopravci těchto zemí náš plugin v tuto chvíli nedokáže pracovat a dopravci těchto zemí nejdou nastavit ani povolit. Zobrazuje se u nich hláška s modrým pruhem "Tohoto dopravce nelze použít, protože vyžaduje zadání celní deklarace"  
 
