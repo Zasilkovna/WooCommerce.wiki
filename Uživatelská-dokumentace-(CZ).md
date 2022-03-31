@@ -82,4 +82,16 @@ Nyní je třeba nakonfigurovat základní nastavení pluginu v sekci **Zásilkov
 
 ![6 zasilkovna nastaveni](https://user-images.githubusercontent.com/57401091/161011184-fa1cf9d6-6219-41fc-bfbd-f911d6fca8e5.png)
 
+### API heslo 
+
+Zde se vyplňuje API heslo Vašeho klientského účtu v Zásilkovně. Toto heslo lze nalézt v sekci [Klientská podpora](https://client.packeta.com/support/).
+
+![7 API](https://user-images.githubusercontent.com/57401091/161012606-784c36ec-e8ea-4cd3-a8d4-034155f21141.png)
+
+### Odesílatel 
+
+Tento parametr vyžaduje konkrétního **Odesílatele** vytvořeného ve Vaší **klientské sekci**, který se bude využívat pro podání zásilky do našeho systému. Do tohoto pole se vyplňuje **označení** daného odesílatele, které lze nalézt v **klientské sekci**, v podsekci **Informace o uživateli** v poli [Odesílatelé](https://client.packeta.com/senders/). 
+
+![8 Oznaüen°](https://user-images.githubusercontent.com/57401091/161013512-53e4c94f-dcb9-4771-9cbb-71a2614653c2.png)
+
 
