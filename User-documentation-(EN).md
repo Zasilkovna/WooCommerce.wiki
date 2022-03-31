@@ -1,0 +1,1 @@
+We are glad you have decided to learn more about our free plugin, developed and maintained directly by Packeta. Undoubtedly, you would like to know which features our plugin provides. In the following text, you will find chapters containing not only the overview of functions our plugin provides but also a guide on how to set up and use the plugin. Let’s get into it then. 
