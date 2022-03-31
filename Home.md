@@ -1,1 +1,1 @@
-Welcome to the WooCommerce wiki!
+[User documentation (EN)](https://github.com/Zasilkovna/WooCommerce/wiki/User-documentation-(EN))
