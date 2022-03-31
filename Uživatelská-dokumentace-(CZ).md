@@ -246,5 +246,32 @@ U jednotlivých zásilek lze provést veškeré potřebné akce pro běžné fun
 
 ![18 ikony](https://user-images.githubusercontent.com/57401091/161026842-57517719-45ad-4188-b968-0ea653778998.png)
 
-### Vysvětlíme si tedy funkce jednotlivých ikon
+**Vysvětlíme si tedy funkce jednotlivých ikon:**
 
+![19exclam](https://user-images.githubusercontent.com/57401091/161028211-5b5da5c4-fa70-481d-8852-ef1cde6be5c6.png)
+
+Ikona vykřičníku upozorňuje na to, že u objednávky nemáte zadanou hmotnost. Tento údaj je pro podání do systému Zásilkovny **povinný**. Po rozkliknutí této ikony, můžete tuto hodnotu zadat a potvrdit tlačítkem **Uložit**.	
+
+![20 hmotnost](https://user-images.githubusercontent.com/57401091/161028779-b9c60e08-8063-46cc-b090-2eaeb471e446.png)
+
+![21 tuzka](https://user-images.githubusercontent.com/57401091/161028830-607e4894-637a-45b2-8c42-8e927ad44560.png)
+
+V případě, že se zobrazuje ikona tužky, není třeba nic upravovat, zásilka má vypočtenou hmotnost z celkové hmotnosti zboží v objednávce a hmotnosti obalového materiálu, pokud jste ji vyplnili v nastavení pluginu. 
+
+Po rozkliknutí Vám ikona tužky umožní upravit zadanou hmotnost. Taktéž je změnu hodnoty potřebné potvrdit tlačítkem **Uložit**. 
+
+![22 sipka](https://user-images.githubusercontent.com/57401091/161029014-6690b0ba-e388-4623-9c25-223781fee34d.png)
+
+Ikona s šipkou slouží pro podání zásilky do systému Zásilkovny. Tato akce vrací pod nadpisem Objednávky odpověď, zda se podání zásilky zdařilo nebo ne, spolu s barevným pruhem značícím úspěch (zelený) nebo chybu (červený). Více informací o řešení chyb naleznete v sekci Nejčastější problémy. 
+
+![24 yep](https://user-images.githubusercontent.com/57401091/161029572-590b2f64-c009-4e6b-884c-c7fc6d9cd574.png)
+
+![23 nope](https://user-images.githubusercontent.com/57401091/161029574-014fab8e-6bfd-4974-8b3d-c6281ebc26fc.png)
+
+Po úspěšném podání zásilky se ve sloupci **Trasovací číslo** zobrazí trasovací číslo zásilky, na které lze kliknout a přenese Vás na trasování dané zásilky. 
+
+![25 trasovani7](https://user-images.githubusercontent.com/57401091/161029855-44ed1afa-9e53-4491-a02f-71097fd6ba4e.png)
+
+![26 sheet](https://user-images.githubusercontent.com/57401091/161029907-0dc0f182-69fd-47f0-a4cc-8e90407b4567.png)
+
+Výběr akcí se po úspěšném podání zásilky do systému Zásilkovny zmenší pouze na jednu ikonu s listem papíru. Přes tuto ikonu lze tisknout jednotlivé štítky pro zásilky. Tento tisk vždy, pokud se jedná o štítek na dopravce, nejdříve zkusí vygenerovat štítek přímý. Pokud se nepodaří vygenerovat přímý štítek dopravce, vygeneruje štítek Zásilkovny, který lze použít také. 
