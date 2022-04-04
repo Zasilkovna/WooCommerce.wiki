@@ -157,7 +157,7 @@ These rules determine the value of the COD surcharge according to the value of t
 
 This field is used for declaring the value, which if exceeded, will cause the selected shipment method to be offered free of charge.  
 
-### Address 
+### Address validation
 
 If you are setting up a carrier for address delivery, you will also have the option to set up address validation. This validation takes place during checkout. You can set it to be required, optional, or completely disabled. If you decide to use address validation, a **Check shipping address** button will appear in the checkout during the shipping method selection.  
 
