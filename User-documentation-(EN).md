@@ -180,6 +180,7 @@ If you choose the optional address validation option, the customer will not be r
 The **Check shipping address** button will not appear in the checkout at all.  
 
 **Pickup points - the use of widget v6**
+
 In case the customer chooses delivery to a pickup point, he will see a **Choose pickup point** button during checkout. By clicking on this button, the client will open the widget v6, in which he can select the desired pickup point for delivery. The selection of pickup points that will be visible is dependent on the settings available in your client section under **User information** in the **Allowed branch settings** subsection.
 
 ![12 1  choose pickup point](https://user-images.githubusercontent.com/92293068/161507893-637cf1b7-9675-4014-b5b9-2259a7563460.png)
