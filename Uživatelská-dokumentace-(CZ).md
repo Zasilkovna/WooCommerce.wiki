@@ -310,7 +310,7 @@ V tomto případě zásilka pravděpodobně obsahuje data, která z rozličných
 
 V této sekci se zobrazují odpovědi našeho systému na akce provedené v administraci WooCommerce, které souvisí se Zásilkovnou.   
 
-**POZNÁMKA: **Zobrazuje se posledních 100 záznamů. 
+**POZNÁMKA:** Zobrazuje se posledních 100 záznamů. 
 
 Chyby jsou zvýrazněny tučně a nejčastěji obsahují zprávu "errorMessage":"Failed to validate attributes". Tato zpráva značí, že některá data v objednávce nejsou považována za validní. Za touto zprávou následuje výčet dat, která jsou nevalidní.  
 
