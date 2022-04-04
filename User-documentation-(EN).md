@@ -1,8 +1,8 @@
 We are glad you have decided to learn more about our free plugin, developed and maintained directly by Packeta. Undoubtedly, you would like to know which features our plugin provides. In the following text, you will find chapters containing not only the overview of functions our plugin provides but also a guide on how to set up and use the plugin. Let’s get into it then. 
 
-#Features
+# Features
 
-###Installation of our plugin allows you to: 
+### Installation of our plugin allows you to: 
 
 * Deliver to pickup places of Packeta Doručení na výdejní místa Zásilkovny (Czech Republic, Slovakian Republic, Hungary, and Romania). 
 * Deliver to pickup places of carriers all around Europe 
@@ -13,7 +13,7 @@ We are glad you have decided to learn more about our free plugin, developed and 
 * Print shipment lists (AWB). 
 * Change the destination pickup point of an existing order in the WordPress administration. 
 
-###Your customers will see two changes in your e-shop: 
+### Your customers will see two changes in your e-shop: 
 
 * An option to choose a pickup place in the e-shop checkout using the widget v6. 
 * Widget HD – a tool, that allows the customers to verify their delivery address before finishing their order. You can choose whether this verification should be required, optional or disabled.  
