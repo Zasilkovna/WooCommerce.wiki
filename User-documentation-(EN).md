@@ -251,7 +251,7 @@ You can interact with individual orders  by using the icons listed in the **Pack
 
 ![18 icons](https://user-images.githubusercontent.com/92293068/161513818-a93a74de-e070-40d8-80a8-4d2e3a223b68.png)
 
-**Let’s explain their functions one by one: **
+**Let’s explain their functions one by one:**
 
 ![19exclam](https://user-images.githubusercontent.com/92293068/161513895-78ab5239-a10f-4b24-aab8-2f3436a09f61.png)
 
