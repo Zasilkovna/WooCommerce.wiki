@@ -4,7 +4,7 @@ Jsme velmi rádi, že jste se rozhodli dozvědět více o bezplatném pluginu, k
 
 ### Instalace našeho pluginu Vám umožní:
 
-* Doručení na výdejní místa Zásilkovny (Česká republika, Slovensko, Maďarsko a Rumunsko.
+* Doručení na výdejní místa Zásilkovny (Česká republika, Slovensko, Maďarsko a Rumunsko).
 * Doručení na výdejní místa dopravců v celé Evropě.
 * Automatické odesílání objednávek do Zásilkovny na jedno kliknutí.
 * U každé objednávky se po odeslání do Zásilkovny automaticky zobrazí číslo zásilky s proklikem na webovou stránku s trasováním zásilky.
