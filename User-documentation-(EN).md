@@ -4,7 +4,7 @@ We are glad you have decided to learn more about our free plugin, developed and 
 
 ### Installation of our plugin allows you to: 
 
-* Deliver to pickup places of Packeta Doručení na výdejní místa Zásilkovny (Czech Republic, Slovakian Republic, Hungary, and Romania). 
+* Deliver to pickup places of Packeta (Czech Republic, Slovakian Republic, Hungary, and Romania). 
 * Deliver to pickup places of carriers all around Europe 
 * Automatically send orders to Packeta with one click. 
 * See the tracking number with a link to a website with the shipment tracking for each order sent to Packeta. 
