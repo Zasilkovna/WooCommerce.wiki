@@ -341,6 +341,27 @@ If your client account has not been authorized yet and you try to submit an orde
 
 ![32 incorrect API password](https://user-images.githubusercontent.com/92293068/161515853-a436fd4a-d6aa-4a6c-9787-5bc58d08a753.png)
 
+# Support for third-party plugins and themes
+We are constantly trying to improve our plugin to make it as compatible as possible with third party plugins / themes.
+
+## Cookies and Content Security Policy
+Author Jonk @ Follow me Darling
+
+Incorrectly configured, this plugin causes the button for Pick up point selection to not appear in the checkout.
+
+For full functionality of the Packeta plugin with the Cookies and Content Security Policy plugin, it needs to be configured as follows:
+
+Administration -> Settings menu -> Cookies and Content Security Policy submenu -> Domains tab -> Always Enable section
+
+In the **Scripts** and **Frames** text boxes insert
+```
+https://widget.packeta.com
+https://hd.widget.packeta.com
+```
+and confirm at the very bottom of the page with the **Save Changes** button.
+
+[[/images/en/Cookies_and_Content_Security_Policy_EN_1800x956_hilights.png|Settings]]
+
 # Common questions
 
 ## What are the minimal required versions of WordPress and PHP?

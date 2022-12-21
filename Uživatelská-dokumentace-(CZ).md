@@ -334,6 +334,27 @@ Pokud ještě nemáte schválený účet, ale snažíte se odeslat zásilku do Z
 
 ![32 nespravne API heslo](https://user-images.githubusercontent.com/57401091/161035486-490c6203-dedb-4e97-89be-9ca2f8f0f70d.png)
 
+# Podpora pluginů a témat třetích stran
+Dlouhodobě se snažíme náš plugin vylepšovat, aby byl co nejvíce kompatibilní s pluginy / tématy třetích stran.
+
+## Cookies and Content Security Policy
+Autor: Jonk @ Follow me Darling
+
+Nesprávně nakonfigurovaný tento plugin způsobí, že se v pokladně nezobrazuje tlačítko pro Výběr výdejního místa. 
+
+Pro plnou funkčnost pluginu Zásilkovny s pluginem Cookies and Content Security Policy je potřeba ho dokonfigurovat takto:
+
+Administrace -> Menu Nastavení -> podmenu Cookies and Content Security Policy -> záložka Domény -> sekce Vždy povolit
+
+Do textových polí **Skripty** a **Rámy** vložit 
+```
+https://widget.packeta.com
+https://hd.widget.packeta.com
+```
+a potvrdit úplně dole na stránce tlačítkem **Uložit změny**.
+
+[[/images/cz/Cookies_and_Content_Security_Policy_1800x956_hilights.png|Nastavení]]
+
 # Časté dotazy
 
 ## Jaká je minimální požadovaná verze WordPress a verze PHP ?
