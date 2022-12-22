@@ -344,7 +344,7 @@ If your client account has not been authorized yet and you try to submit an orde
 # Support for third-party plugins and themes
 We are constantly trying to improve our plugin to make it as compatible as possible with third party plugins / themes.
 
-## Cookies and Content Security Policy
+## Cookies and Content Security Policy 
 Author Jonk @ Follow me Darling
 
 Incorrectly configured, this plugin causes the button for Pick up point selection to not appear in the checkout.
